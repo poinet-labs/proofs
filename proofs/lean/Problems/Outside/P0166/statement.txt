@@ -1,0 +1,4 @@
+∀ n : ℕ, ∀ G : SimpleGraph (Fin n), ∀ k a b : ℕ,
+  G.chromaticNumber = (k : ENat) → G.CliqueFree k → 2 ≤ a → 2 ≤ b → a + b = k + 1 →
+  ∃ s : Set (Fin n), (a : ENat) ≤ (G.induce s).chromaticNumber ∧
+    (b : ENat) ≤ (G.induce (setOf (fun x => x ∉ s))).chromaticNumber

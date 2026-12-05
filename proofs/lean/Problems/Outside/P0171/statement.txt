@@ -1,0 +1,4 @@
+Asymptotics.IsEquivalent Filter.atTop
+  (fun n : ℕ => (sSup (setOf (fun m : ℕ => ∃ G : SimpleGraph (Fin n),
+    (SimpleGraph.cycleGraph 3).Free G ∧ (SimpleGraph.cycleGraph 4).Free G ∧ G.edgeSet.ncard = m)) : ℝ))
+  (fun n : ℕ => ((n : ℝ) / 2) ^ (3 / 2 : ℝ))

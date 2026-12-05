@@ -1,0 +1,23 @@
+{
+  "id": "0180",
+  "title": "Long gaps in dilates modulo a prime",
+  "description": "For a sufficiently large prime $p$, take any set of $\\lfloor\\sqrt p\\rfloor$ residues modulo $p$.\n\nShow that multiplying the entire set by a suitable nonzero residue produces a gap containing at least $\\lfloor100\\sqrt p\\rfloor$ consecutive residues, counted cyclically.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #32",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.32",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/32.lean",
+    "declaration": "Green32.green_32",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Create a long empty interval by multiplying a set of residues by a single nonzero residue."
+}

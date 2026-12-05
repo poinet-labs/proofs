@@ -1,0 +1,23 @@
+{
+  "id": "0103",
+  "title": "The Erdős–Straus conjecture with distinct denominators",
+  "description": "A unit fraction is a fraction with numerator one. Given any integer $n>2$, find three distinct positive denominators $x<y<z$ such that\n\n$$\\frac{4}{n}=\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}.$$\n\nFor example, when $n=3$, the denominators $1$, $4$, and $12$ give the required sum.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #242",
+    "url": "https://www.erdosproblems.com/242",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0b6738965b16912ab122e797599a77a14de630f2",
+    "path": "FormalConjectures/ErdosProblems/242.lean",
+    "declaration": "Erdos242.erdos_242",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Moved the theorem parameters into the proposition."
+  },
+  "summary": "Express four divided by any integer greater than two as the sum of three distinct unit fractions."
+}

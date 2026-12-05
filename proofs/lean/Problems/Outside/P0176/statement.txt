@@ -1,0 +1,2 @@
+Set.Finite (setOf (fun t : Prod ℕ (List ℕ) => t.1.factorial = (t.2.map Nat.factorial).prod ∧
+  t.2.Pairwise (fun a b => b ≤ a) ∧ t.2.headI < t.1 - 1 ∧ ∀ a ∈ t.2, 1 < a))

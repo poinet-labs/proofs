@@ -1,0 +1,23 @@
+{
+  "id": "0146",
+  "title": "Central binomial coefficients coprime to 105",
+  "description": "The central binomial coefficient $\\binom{2n}{n}$ counts the ways to choose $n$ objects from $2n$.\n\nShow that for infinitely many indices $n$, this coefficient is divisible by none of $3$, $5$, and $7$, the prime factors of $105$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #376",
+    "url": "https://www.erdosproblems.com/376",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/376.lean",
+    "declaration": "Erdos376.erdos_376",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many central binomial coefficients avoiding all three prime factors of 105."
+}

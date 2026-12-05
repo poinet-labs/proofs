@@ -1,0 +1,23 @@
+{
+  "id": "0152",
+  "title": "Primes obtained by subtracting powers of two",
+  "description": "Consider integers $n>2$ such that $n-2^k$ is prime for every positive $k$ satisfying $2^k<n$.\n\nFor example, $n=7$ gives the primes $5$ and $3$. Prove that infinitely many integers have this property.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #1142",
+    "url": "https://www.erdosproblems.com/1142",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/1142.lean",
+    "declaration": "Erdos1142.erdos_1142",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many numbers from which every smaller positive power of two can be subtracted to give a prime."
+}

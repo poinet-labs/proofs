@@ -1,0 +1,23 @@
+{
+  "id": "0166",
+  "title": "Splitting a graph into two high-chromatic parts",
+  "description": "Suppose $G$ has chromatic number $k$ and contains no clique of size $k$. For integers $a,b\\geq2$ with $a+b=k+1$, show that its vertices can be partitioned so that the two induced subgraphs have chromatic numbers at least $a$ and $b$, respectively.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #628",
+    "url": "https://www.erdosproblems.com/628",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/628.lean",
+    "declaration": "Erdos628.erdos_628",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Partition a graph without a maximum-order clique into two parts meeting prescribed chromatic bounds."
+}

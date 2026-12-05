@@ -1,0 +1,23 @@
+{
+  "id": "0172",
+  "title": "Dense graphs avoiding a balanced complete bipartite graph",
+  "description": "Fix $r\\geq2$.\n\nProve that there is a constant $c_r>0$ such that for all sufficiently large $n$, a graph on $n$ vertices can have at least $c_r n^{2-1/r}$ edges without containing a copy of $K_{r,r}$.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #714",
+    "url": "https://www.erdosproblems.com/714",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/714.lean",
+    "declaration": "Erdos714.erdos_714",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Construct dense graphs excluding a complete bipartite graph with equal part sizes."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "0110",
+  "title": "A power equal to a sum of consecutive powers",
+  "description": "Find a natural exponent $n>3$ and integers $N\\geq3$, $1\\leq k\\leq N-2$, for which the $n$th power of $N$ equals a sum of consecutive $n$th powers immediately below it:\n\n$$\\sum_{i=k}^{N-1} i^n=N^n.$$\n\nThe upper bound on $k$ requires at least two summands.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A230718",
+    "url": "https://oeis.org/A230718",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/230718.lean",
+    "declaration": "OeisA230718.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a power of exponent greater than three equal to the sum of immediately preceding powers of the same exponent."
+}

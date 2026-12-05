@@ -1,0 +1,1 @@
+∃ n : ℕ, (Nat.digits 10 n).length ^ (Nat.digits 10 n).sum = n ∧ n ≠ 1 ∧ n ≠ 32

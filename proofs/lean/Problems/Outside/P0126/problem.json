@@ -1,0 +1,23 @@
+{
+  "id": "0126",
+  "title": "Zeros in an XOR recurrence",
+  "description": "Let $a_0=0$, $a_1=1$, and $a_{n+2}=(a_{n+1}\\mathbin{\\mathrm{XOR}}(n+2))-a_n$, where XOR is bitwise exclusive-or on integers.\n\nShow that there are exactly eight indices $n\\geq0$ with $a_n=0$.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A182510",
+    "url": "https://oeis.org/A182510",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/182510.lean",
+    "declaration": "OeisA182510.conjecture1",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Count the zero terms in an integer sequence defined by subtraction and bitwise XOR."
+}

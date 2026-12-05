@@ -1,0 +1,1 @@
+∀ n : ℕ, 0 < n → n.divisors.sum id ∣ n * n.divisors.card → Odd n → n = 1

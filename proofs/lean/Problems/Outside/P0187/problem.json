@@ -1,0 +1,23 @@
+{
+  "id": "0187",
+  "title": "Small triangles in the unit disk",
+  "description": "Take $n$ distinct points in the closed unit disk that are not all collinear.\n\nShow that some three distinct points determine a triangle of area at most $Cn^{-2+o(1)}$, with an absolute constant $C$ and an exponent correction tending to zero as $n$ grows.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #77",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.77",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/77.lean",
+    "declaration": "Green77.green_77",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Bound the least triangle area determined by many points in the unit disk."
+}

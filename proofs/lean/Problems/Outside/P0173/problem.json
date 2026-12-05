@@ -1,0 +1,23 @@
+{
+  "id": "0173",
+  "title": "Two anticomplete sets of large chromatic number",
+  "description": "Two disjoint vertex sets are anticomplete if no edge runs between them. Given positive integers $t,c$, find a threshold $d$ such that every graph of chromatic number at least $d$ with no clique of size $t$ has two anticomplete sets, each inducing a graph of chromatic number at least $c$.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #1111",
+    "url": "https://www.erdosproblems.com/1111",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/1111.lean",
+    "declaration": "Erdos1111.erdos_1111",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find two highly chromatic vertex sets with no edges between them under a bound on clique size."
+}

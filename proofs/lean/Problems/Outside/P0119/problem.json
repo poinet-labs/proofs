@@ -1,0 +1,23 @@
+{
+  "id": "0119",
+  "title": "Squarefreeness in a cubic recurrence",
+  "description": "Define $a_0=5$ and $a_{n+1}=(a_n-1)a_n^2+1$. Show that every term is squarefree, meaning that no square of a prime divides it.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A231830",
+    "url": "https://oeis.org/A231830",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/231830.lean",
+    "declaration": "OeisA231830.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Prove that a recurrence starting at five never produces a multiple of a prime square."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "0189",
+  "title": "The twin prime conjecture",
+  "description": "Twin primes are two primes differing by two, such as $11$ and $13$. Show that infinitely many primes $p$ have $p+2$ prime as well.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Twin_prime#Twin_prime_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+    "declaration": "TwinPrimes.twin_primes",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many prime pairs separated by exactly two."
+}

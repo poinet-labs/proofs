@@ -1,0 +1,2 @@
+∀ n : ℕ, 4 ∣ n → ∃ M : Matrix (Fin n) (Fin n) ℝ,
+  (∀ i j, M i j = 1 ∨ M i j = -1) ∧ abs (Matrix.det M) = (n : ℝ) ^ ((n : ℝ) / 2)

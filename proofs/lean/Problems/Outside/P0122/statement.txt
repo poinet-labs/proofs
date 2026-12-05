@@ -1,0 +1,4 @@
+∀ n k : ℕ, MaximalFor (fun m : ℕ => Squarefree m ∧
+  (fun p : Polynomial ℚ => Irreducible p ∧
+    (∀ [h : Fact (Irreducible p)], NumberField.classNumber (AdjoinRoot p) = n))
+    (Polynomial.X ^ 2 + Polynomial.C (m : ℚ))) id k → k % 24 = 19

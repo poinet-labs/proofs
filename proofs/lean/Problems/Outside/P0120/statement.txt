@@ -1,0 +1,4 @@
+∀ p : ℕ, p.Prime → 2 < p →
+  (fun q : ℕ => q.Prime → q = 13)
+    (((Finset.Ico 1 p).sum (fun k => ((k : ℤ) ^ (p - 1) - 1) / (p : ℤ)) -
+      (((p - 1).factorial : ℤ) + 1) / (p : ℤ)) / (p : ℤ)).natAbs

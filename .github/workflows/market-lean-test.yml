@@ -1,0 +1,63 @@
+name: Market Lean integration
+on:
+  pull_request:
+    paths:
+      - 'proofs/**'
+      - '.github/workflows/*statement.yml'
+      - '.github/workflows/market-lean-test.yml'
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Free runner disk space for Lean
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
+      - name: Verify a proof and check valid and invalid statements
+        run: |
+          sudo install -d -o "$USER" /opt/unsorry /opt/unsorry/result
+          git clone --local . /opt/unsorry/repo
+          cd /opt/unsorry/repo/proofs
+          result=/opt/unsorry/result
+          # Build the toolchain and Mathlib before verification allocates runner swap.
+          bash .github/scripts/verify-isolated.sh "$result" prebuild
+          cd lean/Problems/Outside/P0002
+          cat > "$result/proof.lean" <<'LEAN'
+          import Mathlib
+          theorem Problems.Outside.P0002.Proof : ∀ n : Nat, 0 + n = n := Nat.zero_add
+          LEAN
+          cd /opt/unsorry/repo/proofs
+          echo '{"problem_id":"0002"}' > "$result/result.json"
+          bash .github/scripts/verify-isolated.sh "$result"
+          jq -e '.verdict == "accepted"' "$result/result.json"
+          cd lean
+          export ELAN_HOME=/opt/unsorry/elan
+          export PNP_TC_BIN="$(dirname "$("$ELAN_HOME/bin/elan" which lake)")"
+          export PNP_GITCONFIG="$result/gitconfig"
+          export PNP_RW_DIRS="$PWD/.lake/build/ir/Problems/Outside/P0002"
+          check_statement() {
+            ../.github/scripts/lake-locked.sh env "$PWD/.lake/build/bin/checklemma" statement "$result/statement.txt"
+          }
+          for id in 0101 0102; do
+            cp "Problems/Outside/P$id/statement.txt" "$result/statement.txt"
+            check_statement
+          done
+          echo 'Nat' > "$result/statement.txt"
+          code=0
+          check_statement > "$result/checker.log" 2>&1 || code=$?
+          test "$code" -eq 1
+          report_code=0
+          node ../.github/scripts/report-proof.mjs "$result/result.json" "$code" "$result/checker.log" || report_code=$?
+          test "$report_code" -eq 1
+          jq -e '.verdict == "rejected" and (.reason | startswith("Lean expects a proposition"))' "$result/result.json"
+
+      - name: Show fixture diagnostics
+        if: failure()
+        run: |
+          if test -f /opt/unsorry/result/checker.log; then
+            tail -c 10000 /opt/unsorry/result/checker.log | sed 's/^/checker | /'
+          fi

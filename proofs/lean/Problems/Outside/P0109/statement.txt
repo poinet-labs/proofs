@@ -1,0 +1,1 @@
+∀ n : ℕ, 1 < n → ∃ x y : ℕ, 0 < x ∧ 0 < y ∧ n = x + y ∧ Nat.Prime (2 ^ x + y)

@@ -1,0 +1,23 @@
+{
+  "id": "0150",
+  "title": "Sums of reciprocals of distinct primes",
+  "description": "Let $P$ be a nonempty finite set of primes and let $m\\geq2$ be an integer.\n\nProve that infinitely many pairs $(m,P)$ satisfy $\\sum_{p\\in P}1/p=1-1/m$. Each prime in a given sum occurs exactly once.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #313",
+    "url": "https://www.erdosproblems.com/313",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/313.lean",
+    "declaration": "Erdos313.erdos_313",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many ways for distinct prime reciprocals to sum to one minus a unit fraction."
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@poinet/cli",
+  "version": "1.0.0",
+  "description": "Command-line client for poinet problems, proof submissions and rewards",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22.18.0" },
+  "bin": { "poinet": "dist/poinet.mjs", "gh-poinet": "dist/poinet.mjs" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "node --test tools/cli.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^6.0.0"
+  },
+  "publishConfig": { "access": "public" }
+}

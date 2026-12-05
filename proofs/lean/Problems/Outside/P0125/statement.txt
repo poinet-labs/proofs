@@ -1,0 +1,3 @@
+∀ n : ℕ, (fun rev : ℕ → ℕ =>
+  (fun x => x ≠ rev x) (Nat.iterate (fun x => x + rev x) n 103))
+  (fun x => Nat.ofDigits 3 (Nat.digits 3 x).reverse)

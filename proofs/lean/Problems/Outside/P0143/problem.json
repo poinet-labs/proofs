@@ -1,0 +1,23 @@
+{
+  "id": "0143",
+  "title": "A least-common-multiple recurrence at prime indices",
+  "description": "Set $x_0=0$, $x_1=1$, and $x_{n+1}=2x_n+\\mathrm{lcm}(x_n,n+1)$ for $n\\geq1$. For every prime $p$ such that $p-2$ is not prime, prove that the integer quotient $\\lfloor x_p/x_{p-1}\\rfloor$ minus two equals $p$.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A135508",
+    "url": "https://oeis.org/A135508",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/135508.lean",
+    "declaration": "OeisA135508.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Evaluate a quotient of consecutive recurrence terms at specified prime indices."
+}

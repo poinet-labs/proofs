@@ -1,0 +1,3 @@
+Set.Infinite (setOf (fun n : ℕ =>
+  ((Finset.Icc 1 n).sum (fun k => ite (ArithmeticFunction.moebius k = 1) (k : ℚ)
+    (ite (ArithmeticFunction.moebius k = 0) 1 (1 / (k : ℚ))))).den = primorial n))

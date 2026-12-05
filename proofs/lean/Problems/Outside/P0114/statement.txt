@@ -1,0 +1,1 @@
+∀ n : ℕ, Matrix.det (Matrix.of (fun i j : Fin n => (Nat.nth Nat.Prime (i.val + j.val) : ℤ))) = 0 ↔ n = 4

@@ -1,0 +1,23 @@
+{
+  "id": "0111",
+  "title": "Prime powers between consecutive primes",
+  "description": "Let $p<q$ be consecutive primes.\n\nShow that the open interval $(p,q)$ contains at most two distinct numbers that are prime powers. Count a number only once even if it admits more than one power representation.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A080101",
+    "url": "https://oeis.org/A080101",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/80101.lean",
+    "declaration": "OeisA80101.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Bound the number of prime powers in every gap between successive primes."
+}

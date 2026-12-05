@@ -1,0 +1,23 @@
+{
+  "id": "0191",
+  "title": "Borsuk's conjecture in four dimensions",
+  "description": "Let $S$ be a bounded set in four-dimensional Euclidean space containing at least two points.\n\nShow that it can be covered by five sets, each with diameter strictly smaller than that of $S$. Diameter means the supremum of pairwise distances.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Borsuk%27s_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/BorsukConjecture.lean",
+    "declaration": "Borsuk.borsuk_conjecture.four",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Cover every bounded nontrivial set in four dimensions with five smaller-diameter pieces."
+}

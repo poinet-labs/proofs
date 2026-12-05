@@ -1,0 +1,23 @@
+{
+  "id": "0108",
+  "title": "Fermat numbers with prime digit sums",
+  "description": "The Fermat number of index $n$ is $F_n=2^{2^n}+1$. Find an index $n>11$ for which the sum of the decimal digits of $F_n$ is prime.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A108301",
+    "url": "https://oeis.org/A108301",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/108301.lean",
+    "declaration": "OeisA108301.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a Fermat number beyond index eleven whose decimal digits sum to a prime."
+}

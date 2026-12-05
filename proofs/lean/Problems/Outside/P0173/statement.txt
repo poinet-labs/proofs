@@ -1,0 +1,4 @@
+∀ t c : ℕ, 1 ≤ t → 1 ≤ c → ∃ d : ℕ, 1 ≤ d ∧ ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),
+  (d : ENat) ≤ G.chromaticNumber → G.CliqueFree t →
+  ∃ A B : Set (Fin n), Disjoint A B ∧ (∀ a ∈ A, ∀ b ∈ B, ¬ G.Adj a b) ∧
+    (c : ENat) ≤ (G.induce A).chromaticNumber ∧ (c : ENat) ≤ (G.induce B).chromaticNumber

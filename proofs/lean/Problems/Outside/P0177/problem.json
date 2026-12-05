@@ -1,0 +1,23 @@
+{
+  "id": "0177",
+  "title": "A large subset whose pairwise sums leave the original set",
+  "description": "Let $A$ be a set of $n$ integers.\n\nShow that for all sufficiently large $n$ it contains a subset $S$ of size at least $(\\log n)^{100}$ such that $a+b$ lies outside $A$ for every pair of distinct elements $a,b$ of $S$.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #2",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.2",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/2.lean",
+    "declaration": "Green2.green_2",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Extract a large subset whose sums of distinct pairs avoid the original integer set."
+}

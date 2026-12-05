@@ -1,0 +1,5 @@
+∀ k : ℕ, ∀ w : Fin k → ℕ, (∀ j, w j < 10) →
+  Filter.Tendsto (fun n : ℕ =>
+    (((Finset.range n).filter (fun i => ∀ j : Fin k,
+      Nat.floor ((10 : ℝ) ^ (i + j.val + 1) * Int.fract Real.pi) % 10 = w j)).card : ℝ) / n)
+    Filter.atTop (nhds (1 / (10 : ℝ) ^ k))

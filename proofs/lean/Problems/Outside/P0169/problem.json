@@ -1,0 +1,23 @@
+{
+  "id": "0169",
+  "title": "A spanning hypercube in a dense graph",
+  "description": "The $n$-cube has one vertex for each binary string of length $n$ and edges between strings differing in one position.\n\nFind a constant $c>0$ such that every graph on $2^n$ vertices with minimum degree greater than $(1-c)2^n$ contains a spanning copy of this cube.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #1035",
+    "url": "https://www.erdosproblems.com/1035",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/1035.lean",
+    "declaration": "Erdos1035.erdos_1035",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Force a spanning hypercube by requiring every vertex to have sufficiently many neighbors."
+}

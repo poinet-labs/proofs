@@ -1,0 +1,23 @@
+{
+  "id": "0130",
+  "title": "Density of ones in the Kolakoski sequence",
+  "description": "The Kolakoski sequence begins $1,2,2,1,1,2,\\ldots$. Its runs alternate between ones and twos, and the successive run lengths reproduce the sequence itself.\n\nProve that the proportion of ones in the first $N$ terms tends to $1/2$ as $N$ tends to infinity.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A000002",
+    "url": "https://oeis.org/A000002",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/2.lean",
+    "declaration": "OeisA2.density_one",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine the limiting frequency of ones in the self-describing Kolakoski sequence."
+}

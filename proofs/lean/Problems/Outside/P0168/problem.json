@@ -1,0 +1,23 @@
+{
+  "id": "0168",
+  "title": "Packing trees of successive orders",
+  "description": "Choose one tree $T_k$ on $k$ vertices for every $k$ from two through $n$.\n\nShow that they can all be embedded in the complete graph $K_n$ with disjoint edge sets. Their combined edge count is exactly the number of edges of $K_n$.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #743",
+    "url": "https://www.erdosproblems.com/743",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/743.lean",
+    "declaration": "Erdos743.erdos_743",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Pack one tree of each order from two through the host size into a complete graph."
+}

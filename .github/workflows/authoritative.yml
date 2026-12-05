@@ -1,0 +1,140 @@
+name: Verify Proof
+
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Pull request number
+        required: true
+        type: string
+      head_sha:
+        description: Full current PR head SHA
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: proof-${{ inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  start-check:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    permissions:
+      pull-requests: read
+      checks: write
+    outputs:
+      check_id: ${{ steps.start.outputs.check_id }}
+    steps:
+      - id: start
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          HEAD_SHA: ${{ inputs.head_sha }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          [[ "$PR" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" |
+            jq -e --arg head "$HEAD_SHA" --arg base "$BASE_BRANCH" \
+              '.state == "open" and .head.sha == $head and .base.ref == $base'
+          check_id=$(gh api -X POST "repos/$GITHUB_REPOSITORY/check-runs" \
+            -f name="Lean proof verification" -f head_sha="$HEAD_SHA" -f status=in_progress \
+            -f details_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .id)
+          echo "check_id=$check_id" >> "$GITHUB_OUTPUT"
+
+  verify:
+    needs: start-check
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Prepare proof from PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          HEAD_SHA: ${{ inputs.head_sha }}
+          BASE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          [[ "$PR" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          target=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq 'select(.state == "open") | .base.ref')
+          test "$target" = "$BASE_BRANCH"
+          sudo mkdir -p /opt/unsorry
+          sudo chown "$(id -u):$(id -g)" /opt/unsorry
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            fetch --no-tags origin "+refs/pull/$PR/head:refs/unsorry/pr-head"
+          git clone --no-hardlinks --no-checkout "$PWD" /opt/unsorry/repo
+          git -C /opt/unsorry/repo checkout --detach "$GITHUB_SHA"
+          git -C /opt/unsorry/repo fetch "$PWD" refs/unsorry/pr-head:refs/unsorry/pr-head
+          cd /opt/unsorry/repo/proofs
+          node .github/scripts/prepare-proof.mjs "$PR" "$HEAD_SHA" /opt/unsorry/result
+
+      - name: Free runner disk space for Lean cache
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
+
+      - name: Restore prebuilt Lean environment cache
+        id: lean-cache
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            /opt/unsorry/elan
+            /opt/unsorry/repo/proofs/lean/.lake
+          key: unsorry-lean-v2-${{ hashFiles('proofs/lean/lean-toolchain', 'proofs/lean/lake-manifest.json', 'proofs/lean/lakefile.toml', 'proofs/lean/CheckLemma.lean', 'proofs/lean/Problems.lean', 'proofs/lean/Problems/Defs.lean') }}
+
+      - name: Prebuild trusted Lean environment
+        if: steps.lean-cache.outputs.cache-hit != 'true'
+        working-directory: /opt/unsorry/repo/proofs
+        run: bash .github/scripts/verify-isolated.sh /opt/unsorry/result prebuild
+
+      - name: Save prebuilt Lean environment cache
+        if: steps.lean-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            /opt/unsorry/elan
+            /opt/unsorry/repo/proofs/lean/.lake
+          key: ${{ steps.lean-cache.outputs.cache-primary-key }}
+
+      - name: Run isolated Lean verification
+        working-directory: /opt/unsorry/repo/proofs
+        run: bash .github/scripts/verify-isolated.sh /opt/unsorry/result
+
+      - name: Upload validation record
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: proof-result
+          retention-days: 7
+          path: |
+            /opt/unsorry/result/result.json
+            /opt/unsorry/result/checker.log
+          if-no-files-found: ignore
+
+  finish-check:
+    if: always() && needs.start-check.result == 'success'
+    needs: [start-check, verify]
+    runs-on: ubuntu-24.04
+    permissions:
+      checks: write
+    steps:
+      - name: Report the result on the proof commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHECK_ID: ${{ needs.start-check.outputs.check_id }}
+          RESULT: ${{ needs.verify.result }}
+        run: |
+          case "$RESULT" in
+            success) conclusion=success ;;
+            cancelled) conclusion=cancelled ;;
+            *) conclusion=failure ;;
+          esac
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/check-runs/$CHECK_ID" \
+            -f status=completed -f conclusion="$conclusion" --silent

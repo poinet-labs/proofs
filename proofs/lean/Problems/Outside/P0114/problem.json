@@ -1,0 +1,23 @@
+{
+  "id": "0114",
+  "title": "Singularity of the prime Hankel matrix",
+  "description": "Index the primes starting at $p_0=2$. Form the $n$-by-$n$ matrix with entry $p_{i+j}$ in row $i$ and column $j$, using indices from zero.\n\nShow that its determinant vanishes if and only if $n=4$.",
+  "category": "linear-algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A024356",
+    "url": "https://oeis.org/A024356",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/24356.lean",
+    "declaration": "OeisA24356.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine when the determinant of a Hankel matrix built from the primes is zero."
+}

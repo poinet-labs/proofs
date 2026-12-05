@@ -1,0 +1,23 @@
+{
+  "id": "0181",
+  "title": "Covering an interval with prime residue classes",
+  "description": "For each prime $p$ in $[N^{0.51},2N^{0.51})$, choose one residue class modulo $p$.\n\nProve that for every $\\varepsilon>0$ and all sufficiently large $N$, the union of the chosen classes contains at least $N^{1-\\varepsilon}$ integers from one through $N$, regardless of the choices.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #43",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.43",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/43.lean",
+    "declaration": "Green43.green_43",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Bound how much of an interval must be covered by choosing one residue class for each prime in a short range."
+}

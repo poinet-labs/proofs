@@ -1,0 +1,2 @@
+∃ n N k : ℕ, 3 < n ∧ 3 ≤ N ∧ k ∈ Finset.Icc 1 (N - 2) ∧
+  (Finset.Ico k N).sum (fun i => i ^ n) = N ^ n

@@ -1,0 +1,5 @@
+∀ n : ℕ, 3 ≤ n →
+  sInf (setOf (fun N : ℕ => ∀ P : Finset (EuclideanSpace ℝ (Fin 2)), P.card = N →
+    (∀ x ∈ P, ∀ y ∈ P, ∀ z ∈ P, x ≠ y → x ≠ z → y ≠ z → ¬ Collinear ℝ {x, y, z}) →
+    ∃ S : Finset (EuclideanSpace ℝ (Fin 2)), S.card = n ∧ S ⊆ P ∧
+      ∀ a ∈ S, a ∉ convexHull ℝ (setOf (fun x => x ∈ S ∧ x ≠ a)))) = 2 ^ (n - 2) + 1

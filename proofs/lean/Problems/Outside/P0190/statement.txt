@@ -1,0 +1,2 @@
+∃ G : SimpleGraph (Fin 99), G.LocallyLinear ∧
+  Pairwise (fun i j => ¬ G.Adj i j → (G.neighborSet i ∩ G.neighborSet j).ncard = 2)

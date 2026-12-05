@@ -1,0 +1,23 @@
+{
+  "id": "0160",
+  "title": "Values omitted by Hofstadter's Q sequence",
+  "description": "Set $Q(1)=Q(2)=1$. For $n>2$ use the recurrence $Q(n)=Q(n-Q(n-1))+Q(n-Q(n-2))$, with both arguments positive and smaller than $n$.\n\nShow that infinitely many positive integers never occur as values of $Q$.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #422",
+    "url": "https://www.erdosproblems.com/422",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/422.lean",
+    "declaration": "Erdos422.erdos_422",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether infinitely many positive integers are missing from the Hofstadter Q sequence."
+}

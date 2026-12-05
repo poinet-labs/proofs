@@ -1,0 +1,23 @@
+{
+  "id": "0131",
+  "title": "Perfect powers among partition numbers",
+  "description": "Let $p(k)$ count the ways to partition the natural number $k$ into a sum of positive integers, ignoring order.\n\nProve that $p(k)$ never equals $x^m$ with integers $x>1$ and $m>1$.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A000041",
+    "url": "https://oeis.org/A000041",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/41.lean",
+    "declaration": "OeisA41.noPowerPartitionNumber",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Rule out nontrivial perfect powers among the numbers of integer partitions."
+}

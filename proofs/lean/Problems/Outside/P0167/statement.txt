@@ -1,0 +1,3 @@
+∃ C : ℕ, ∀ n : ℕ, ∀ G : SimpleGraph (Fin n),
+  (∀ v : Fin n, ∀ c : G.Walk v v, c.IsCycle →
+    Set.ncard (setOf (fun e => c.IsChord e)) < c.length) → G.edgeSet.ncard ≤ C * n

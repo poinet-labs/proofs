@@ -1,0 +1,23 @@
+{
+  "id": "0125",
+  "title": "The reverse-and-add orbit of 103 in base three",
+  "description": "Start at $103$ in decimal. At each step write the current number in base three, reverse its digits, interpret the reversal in base three, and add it to the current number.\n\nShow that no term of this orbit is a base-three palindrome.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A077408",
+    "url": "https://oeis.org/A077408",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/77408.lean",
+    "declaration": "OeisA77408.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that repeated ternary digit reversal and addition starting from 103 never reaches a palindrome."
+}

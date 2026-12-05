@@ -1,0 +1,23 @@
+{
+  "id": "0200",
+  "title": "Compositeness of all later Fermat numbers",
+  "description": "The Fermat numbers are $F_n=2^{2^n}+1$.\n\nProve that $F_n$ is composite for every index $n>4$, so that no index beyond the first five yields a prime.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fermat_number",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/Fermat.lean",
+    "declaration": "Fermat.fermat_number_are_composite",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that all Fermat numbers after the first five are composite."
+}

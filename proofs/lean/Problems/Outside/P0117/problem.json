@@ -1,0 +1,23 @@
+{
+  "id": "0117",
+  "title": "A zero digit in every fortieth power",
+  "description": "Raise an integer $b>1$ to the fortieth power and write the result in decimal notation.\n\nProve that the expansion of $b^{40}$ always contains at least one zero.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A103662",
+    "url": "https://oeis.org/A103662",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/103662.lean",
+    "declaration": "OeisA103662.conjecture.variants.a_40",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a zero somewhere in the decimal expansion of every fortieth power with base greater than one."
+}

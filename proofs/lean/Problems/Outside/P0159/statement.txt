@@ -1,0 +1,1 @@
+∀ k : ℕ, 3 ≤ k → ∃ a d : ℕ, ∀ i : ℕ, i < k → Nat.nth Nat.Prime (a + i) = Nat.nth Nat.Prime a + i * d

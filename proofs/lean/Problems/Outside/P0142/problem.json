@@ -1,0 +1,23 @@
+{
+  "id": "0142",
+  "title": "A small prime congruent to one",
+  "description": "For every integer $n>1$, find a prime $p$ with $p\\equiv1\\pmod n$ and $p<n^2$. The bound is strict and must hold for every modulus $n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A034694",
+    "url": "https://oeis.org/A034694",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/34694.lean",
+    "declaration": "OeisA34694.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a prime below the square of a given modulus in its residue class of one."
+}

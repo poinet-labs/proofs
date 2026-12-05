@@ -1,0 +1,4 @@
+∀ X : Finset (Prod ℝ ℝ), 2 ≤ X.card → ∃ p ∈ X, ∃ q ∈ X, p ≠ q ∧
+  (fun cross : (Prod ℝ ℝ) → ℝ =>
+    abs ((((X.filter (fun x => 0 < cross x)).card : ℤ) - ((X.filter (fun x => cross x < 0)).card : ℤ))) ≤ 100)
+  (fun x => (q.1 - p.1) * (x.2 - p.2) - (q.2 - p.2) * (x.1 - p.1))

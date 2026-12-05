@@ -1,0 +1,23 @@
+{
+  "id": "0178",
+  "title": "A Lipschitz graph without three-term progressions",
+  "description": "Find an integer-valued function $f$ on the natural numbers with a finite Lipschitz constant. Its graph must contain no three-term arithmetic progression: for every $n\\geq0$ and $d>0$, require $f(n)+f(n+2d)\ne2f(n+d)$.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #15",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.15",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/15.lean",
+    "declaration": "Green15.green_15",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Construct a Lipschitz function on the natural numbers whose graph avoids all three-term arithmetic progressions."
+}

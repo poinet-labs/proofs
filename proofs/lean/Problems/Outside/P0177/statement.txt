@@ -1,0 +1,2 @@
+∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ A : Finset ℤ, A.card = n →
+  ∃ S : Finset ℤ, S ⊆ A ∧ (∀ a ∈ S, ∀ b ∈ S, a ≠ b → a + b ∉ A) ∧ (Real.log n) ^ 100 ≤ (S.card : ℝ)

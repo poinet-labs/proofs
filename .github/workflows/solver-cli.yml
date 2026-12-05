@@ -1,0 +1,33 @@
+name: Solver CLI
+on:
+  pull_request:
+    paths:
+      - 'proofs/skills/poinet-solver/**'
+      - 'proofs/tools/cli.test.mjs'
+      - 'proofs/package*.json'
+      - 'proofs/tsconfig.json'
+      - '.github/workflows/solver-cli.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'proofs/skills/poinet-solver/**'
+      - 'proofs/tools/cli.test.mjs'
+      - 'proofs/package*.json'
+      - 'proofs/tsconfig.json'
+      - '.github/workflows/solver-cli.yml'
+permissions:
+  contents: read
+jobs:
+  cli:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: proofs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22.18.0
+      - run: npm ci
+      - run: npm test
+      - run: npm pack --dry-run

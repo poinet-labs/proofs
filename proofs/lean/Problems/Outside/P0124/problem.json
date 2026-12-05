@@ -1,0 +1,23 @@
+{
+  "id": "0124",
+  "title": "Primes one above a product of consecutive integers",
+  "description": "Fix a length $n\\geq1$. Can the product of $n$ consecutive integers starting at $k+1$, with $k\\geq1$, be one less than a prime? Show that length four is the unique length for which this is impossible.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A078729",
+    "url": "https://oeis.org/A078729",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/78729.lean",
+    "declaration": "OeisA78729.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine which product lengths can produce a prime after adding one."
+}

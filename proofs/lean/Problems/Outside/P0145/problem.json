@@ -1,0 +1,23 @@
+{
+  "id": "0145",
+  "title": "Brocard's factorial square problem",
+  "description": "The identities $4!+1=5^2$, $5!+1=11^2$, and $7!+1=71^2$ give three solutions.\n\nProve that if $n!+1$ is a perfect square for a natural number $n$, then $n$ is one of $4,5,7$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #398",
+    "url": "https://www.erdosproblems.com/398",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/398.lean",
+    "declaration": "Erdos398.erdos_398",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine all factorials that lie exactly one below a perfect square."
+}

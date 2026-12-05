@@ -1,0 +1,1 @@
+Set.Finite (setOf (fun n : ℕ => (∃ k : ℕ, n = 2 ^ k) ∧ Nat.digits 3 n ⊆ [0, 1]))

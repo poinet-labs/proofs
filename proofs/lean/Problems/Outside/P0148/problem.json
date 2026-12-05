@@ -1,0 +1,23 @@
+{
+  "id": "0148",
+  "title": "A family of prime-free exponential expressions",
+  "description": "Find a natural number $m$ coprime to six such that $2^k3^\\ell m+1$ is never prime.\n\nThe same $m$ must work for every pair of nonnegative exponents $k,\\ell$, including zero.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #203",
+    "url": "https://www.erdosproblems.com/203",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/203.lean",
+    "declaration": "Erdos203.erdos_203",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Choose one multiplier that prevents an entire two-parameter family from containing primes."
+}

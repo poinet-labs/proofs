@@ -1,0 +1,23 @@
+{
+  "id": "0175",
+  "title": "Distances between vertices of a convex polyhedron",
+  "description": "Take the $n$ vertices of a convex polyhedron spanning three-dimensional space. For every $\\varepsilon>0$, prove that for all sufficiently large $n$ these vertices determine at least $(1-\\varepsilon)n/2$ distinct distances.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #660",
+    "url": "https://www.erdosproblems.com/660",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/660.lean",
+    "declaration": "Erdos660.erdos_660",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Give an asymptotic lower bound on the number of distinct distances among vertices of a convex polyhedron."
+}

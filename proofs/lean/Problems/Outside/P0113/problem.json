@@ -1,0 +1,23 @@
+{
+  "id": "0113",
+  "title": "Twenty-four sixes in a factorial",
+  "description": "Write $k!$ in ordinary decimal notation and count every occurrence of the digit six.\n\nShow that this count is never exactly $24$, for any natural number $k$.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A072200",
+    "url": "https://oeis.org/A072200",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/72200.lean",
+    "declaration": "OeisA72200.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that no factorial has exactly twenty-four occurrences of the digit six."
+}

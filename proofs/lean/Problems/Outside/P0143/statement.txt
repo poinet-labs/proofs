@@ -1,0 +1,2 @@
+∀ x : ℕ → ℕ, x 0 = 0 → x 1 = 1 → (∀ n : ℕ, 1 ≤ n → x (n + 1) = 2 * x n + Nat.lcm (x n) (n + 1)) →
+  ∀ p : ℕ, p.Prime → ¬ (p - 2).Prime → x p / x (p - 1) - 2 = p

@@ -1,0 +1,4 @@
+∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, ∀ G : SimpleGraph (Fin (2 ^ n)), ∀ [h : DecidableRel G.Adj],
+  (∀ v, (1 - c) * 2 ^ n < (G.degree v : ℝ)) →
+  ∃ f : (Fin n → Bool) → Fin (2 ^ n), Function.Injective f ∧
+    ∀ u v, (Finset.univ.filter (fun i => u i ≠ v i)).card = 1 → G.Adj (f u) (f v)

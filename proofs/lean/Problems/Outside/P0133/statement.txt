@@ -1,0 +1,2 @@
+∀ n : ℕ, 3 ≤ n → Odd n → ∃ p q : ℕ, p.Prime ∧ 0 < q ∧
+  (∀ m : ℕ, m ≤ q → ∃ s : Finset ℕ, s ⊆ q.divisors ∧ s.sum id = m) ∧ n = p + q

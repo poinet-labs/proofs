@@ -1,0 +1,23 @@
+{
+  "id": "0198",
+  "title": "Normality of pi in base ten",
+  "description": "Fix any word of $k$ decimal digits. Count its occurrences starting at each of the first $N$ positions after the decimal point of $\\pi$, allowing overlapping occurrences.\n\nProve that the count divided by $N$ tends to $10^{-k}$ for every word.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Normal_number",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/NormalityOfPi.lean",
+    "declaration": "NormalNumber.pi_normal_base_ten",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that every finite string of decimal digits occurs in pi with its predicted limiting frequency."
+}

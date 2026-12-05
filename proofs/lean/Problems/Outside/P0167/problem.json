@@ -1,0 +1,23 @@
+{
+  "id": "0167",
+  "title": "An edge bound for graphs with few cycle chords",
+  "description": "A chord joins two nonconsecutive vertices of a cycle. Suppose every cycle of a finite graph has fewer chords than vertices.\n\nProve that there is an absolute constant $C$ such that every such graph on $n$ vertices has at most $Cn$ edges.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #642",
+    "url": "https://www.erdosproblems.com/642",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/642.lean",
+    "declaration": "Erdos642.erdos_642",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Bound the edge count of a graph when every cycle has fewer chords than vertices."
+}

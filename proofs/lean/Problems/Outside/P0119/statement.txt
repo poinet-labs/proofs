@@ -1,0 +1,1 @@
+∀ n : ℕ, Squarefree (Nat.iterate (fun x : ℕ => (x - 1) * x ^ 2 + 1) n 5)

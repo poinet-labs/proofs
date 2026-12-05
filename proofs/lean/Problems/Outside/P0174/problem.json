@@ -1,0 +1,23 @@
+{
+  "id": "0174",
+  "title": "Distinct distances in sets without isosceles triangles",
+  "description": "Let $A$ be a set of $n$ points in the plane such that no three distinct points form an isosceles triangle, even a degenerate one.\n\nShow that the number of distinct distances is at least $nf(n)$ for some function $f(n)$ tending to infinity.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #657",
+    "url": "https://www.erdosproblems.com/657",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/657.lean",
+    "declaration": "Erdos657.erdos_657",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that ruling out isosceles triangles forces superlinear growth in the number of distances."
+}

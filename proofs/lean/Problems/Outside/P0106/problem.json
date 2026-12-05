@@ -1,0 +1,23 @@
+{
+  "id": "0106",
+  "title": "Fixed points of decimal prime-factor encoding",
+  "description": "Write $n\\geq2$ as a product of powers of distinct primes, ordered from smallest to largest. For each prime, write the prime followed by its exponent in decimal, even when the exponent is one. Join these digit strings to form $a(n)$.\n\nFor example, $31=31^1$ gives the digits $31$ followed by $1$. Likewise, $177147=3^{11}$ gives $3$ followed by $11$. Thus both numbers have the same encoding:\n\n$$a(31)=a(177147)=311.$$\n\nDoes any integer $n\\geq2$ reproduce itself under this rule, so that $a(n)=n$?",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A067599",
+    "url": "https://oeis.org/A067599",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/67599.lean",
+    "declaration": "OeisA67599.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether writing out the primes and exponents of a factorization can reproduce the original number."
+}

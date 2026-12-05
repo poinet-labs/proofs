@@ -1,0 +1,23 @@
+{
+  "id": "0193",
+  "title": "Graceful labelings of trees",
+  "description": "Let $T$ be a finite tree with $m$ edges. Assign distinct labels from $\\{0,\\ldots,m\\}$ to its vertices so that the absolute differences across the edges take every value from one through $m$ exactly once.\n\nShow that such a labeling exists for every tree.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Graceful_labeling",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/GracefulLabeling.lean",
+    "declaration": "GracefulLabeling.graceful_tree_conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Label the vertices of every tree so that edge differences run through all integers from one to the number of edges."
+}

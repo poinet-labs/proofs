@@ -1,0 +1,1 @@
+∀ n : ℕ, 0 < n → n.divisors.sum id = 2 * (n.divisors.filter (fun d => d.Coprime (n / d))).sum id → n % 216 = 108

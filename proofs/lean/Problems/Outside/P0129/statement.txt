@@ -1,0 +1,2 @@
+∀ n : ℕ, 2 ≤ n → ∃ k : ℕ, Nat.Prime (Nat.iterate
+  (fun x : ℕ => x.primeFactorsList.foldl (fun a b => a * 10 ^ (Nat.digits 10 b).length + b) 0) k n)

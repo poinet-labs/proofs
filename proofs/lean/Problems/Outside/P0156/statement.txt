@@ -1,0 +1,1 @@
+Irrational (tsum (fun n : ℕ => 1 / (((n + 2).factorial : ℝ) - 1)))

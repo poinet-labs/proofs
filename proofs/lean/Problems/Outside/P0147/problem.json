@@ -1,0 +1,23 @@
+{
+  "id": "0147",
+  "title": "Equal totients at consecutive integers",
+  "description": "Euler's totient $\\varphi(n)$ counts the positive integers at most $n$ that are coprime to $n$.\n\nProve that $\\varphi(n)=\\varphi(n+1)$ for infinitely many natural numbers $n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #1003",
+    "url": "https://www.erdosproblems.com/1003",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/1003.lean",
+    "declaration": "Erdos1003.erdos_1003",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that consecutive integers have equal Euler totients infinitely often."
+}

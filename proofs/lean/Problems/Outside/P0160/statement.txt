@@ -1,0 +1,3 @@
+∀ f : PNat → PNat, f 1 = 1 → f 2 = 1 →
+  (∀ n : PNat, 2 < n → f (n - 1) < n ∧ f (n - 2) < n ∧ f n = f (n - f (n - 1)) + f (n - f (n - 2))) →
+  Set.Infinite (setOf (fun n : PNat => ∀ x : PNat, f x ≠ n))

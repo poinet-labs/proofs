@@ -1,0 +1,2 @@
+∀ s : Set (EuclideanSpace ℝ (Fin 4)), Bornology.IsBounded s → s.Nontrivial →
+  ∃ c : Fin 5 → Set (EuclideanSpace ℝ (Fin 4)), s ⊆ Set.iUnion c ∧ ∀ i, Metric.ediam (c i) < Metric.ediam s

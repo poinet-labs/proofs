@@ -1,0 +1,1 @@
+∀ k : ℕ, ¬ ∃ x m : ℕ, 1 < x ∧ 1 < m ∧ x ^ m = Fintype.card (Nat.Partition k)

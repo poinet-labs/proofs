@@ -1,0 +1,2 @@
+Set.Infinite (setOf (fun t : Prod ℕ (Finset ℕ) => 2 ≤ t.1 ∧ t.2.Nonempty ∧ (∀ p ∈ t.2, Nat.Prime p) ∧
+  t.2.sum (fun p => (1 : ℚ) / p) = 1 - 1 / (t.1 : ℚ)))

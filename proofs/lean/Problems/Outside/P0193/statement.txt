@@ -1,0 +1,3 @@
+∀ n : ℕ, ∀ T : SimpleGraph (Fin n), T.IsTree →
+  ∃ f : Fin n → ℕ, Function.Injective f ∧ (∀ v, f v ≤ T.edgeSet.ncard) ∧
+    ∀ d : ℕ, (1 ≤ d ∧ d ≤ T.edgeSet.ncard) ↔ ∃ u v, T.Adj u v ∧ Int.natAbs ((f u : ℤ) - (f v : ℤ)) = d

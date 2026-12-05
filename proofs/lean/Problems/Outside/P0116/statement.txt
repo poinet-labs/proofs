@@ -1,0 +1,1 @@
+∀ n : ℕ, Nat.Prime (Nat.iterate (fun x : ℕ => 2 ^ x - 1) n 2)

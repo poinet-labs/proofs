@@ -1,0 +1,3 @@
+∀ r : ℕ, 2 ≤ r → ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+  c * (n : ℝ) ^ ((2 : ℝ) - 1 / (r : ℝ)) ≤
+    (SimpleGraph.extremalNumber n (SimpleGraph.completeBipartiteGraph (Fin r) (Fin r)) : ℝ)

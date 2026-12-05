@@ -1,0 +1,23 @@
+{
+  "id": "0194",
+  "title": "The union-closed sets conjecture",
+  "description": "Consider a finite family of subsets of a nonempty finite ground set, closed under pairwise union, other than the family consisting solely of the empty set.\n\nProve that some ground-set element belongs to at least half of the members of the family.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Union-closed_sets_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/UnionClosed.lean",
+    "declaration": "UnionClosed.union_closed",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find an element present in at least half the sets of a finite union-closed family."
+}

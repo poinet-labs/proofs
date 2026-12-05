@@ -1,0 +1,23 @@
+{
+  "id": "0120",
+  "title": "Prime values of the Lerch quotient",
+  "description": "For an odd prime $p$, set $q_p(k)=(k^{p-1}-1)/p$ and $W_p=((p-1)!+1)/p$. The Lerch quotient is $(\\sum_{k=1}^{p-1}q_p(k)-W_p)/p$.\n\nShow that if its absolute value is prime, that value must be $13$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A197630",
+    "url": "https://oeis.org/A197630",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/197630.lean",
+    "declaration": "OeisA197630.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine which prime values can occur as the absolute value of a Lerch quotient."
+}

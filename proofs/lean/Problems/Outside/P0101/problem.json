@@ -1,0 +1,23 @@
+{
+  "id": "0101",
+  "title": "Goldbach's conjecture",
+  "description": "Let $n$ be an even natural number greater than two. Prove that there are primes $p$ and $q$ such that $n=p+q$. The two primes may be equal.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0b6738965b16912ab122e797599a77a14de630f2",
+    "path": "FormalConjectures/Wikipedia/GoldbachConjecture.lean",
+    "declaration": "GoldbachConjecture.goldbach",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Extracted the proposition without the theorem wrapper or placeholder proof."
+  },
+  "summary": "Write every even integer greater than two as the sum of two primes."
+}

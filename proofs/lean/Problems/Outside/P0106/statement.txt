@@ -1,0 +1,3 @@
+∃ n : ℕ, 2 ≤ n ∧
+  ((n.primeFactorsList.dedup).flatMap (fun p => [p, n.primeFactorsList.count p])).foldl
+    (fun a b => a * 10 ^ (Nat.digits 10 b).length + b) 0 = n

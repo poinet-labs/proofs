@@ -1,0 +1,4 @@
+∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ P : Finset (EuclideanSpace ℝ (Fin 3)), P.card = n →
+  ConvexIndependent ℝ (fun x : P => x.val) → (∀ x : (EuclideanSpace ℝ (Fin 3)), x ∈ affineSpan ℝ (P : Set (EuclideanSpace ℝ (Fin 3)))) →
+  (1 - ε) * ((n : ℝ) / 2) ≤
+    (Set.ncard (setOf (fun r : ℝ => ∃ x ∈ P, ∃ y ∈ P, x ≠ y ∧ dist x y = r)) : ℝ)

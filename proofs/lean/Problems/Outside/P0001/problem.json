@@ -1,0 +1,11 @@
+{
+  "id": "0001",
+  "title": "Adding zero on the right",
+  "description": "Let $n$ be any natural number, including zero. Prove the right identity for natural-number addition: $n+0=n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "summary": "Prove that zero is a right identity for addition on the natural numbers."
+}

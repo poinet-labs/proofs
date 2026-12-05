@@ -1,0 +1,23 @@
+{
+  "id": "0133",
+  "title": "Odd numbers as a prime plus a practical number",
+  "description": "A positive integer $q$ is practical if every integer from one through $q$ is a sum of distinct positive divisors of $q$.\n\nShow that every odd integer at least three can be written as a prime plus a practical number.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A005153",
+    "url": "https://oeis.org/A005153",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/5153.lean",
+    "declaration": "OeisA5153.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Represent every odd integer at least three as a sum of a prime and a practical number."
+}

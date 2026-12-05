@@ -1,0 +1,1 @@
+∀ n : ℕ, 0 < n → ((¬ ∃ k : ℕ, 0 < k ∧ Nat.Prime ((Finset.range n).prod (fun i => k + i + 1) + 1)) ↔ n = 4)

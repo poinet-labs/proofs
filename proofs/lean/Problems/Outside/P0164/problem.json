@@ -1,0 +1,23 @@
+{
+  "id": "0164",
+  "title": "Nonunique minimizers of distinct planar distances",
+  "description": "For a set of $n$ planar points, count the distinct distances between different points.\n\nShow that for all sufficiently large $n$, at least two sets attain the smallest possible count and cannot be obtained from each other by a similarity.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #91",
+    "url": "https://www.erdosproblems.com/91",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/91.lean",
+    "declaration": "Erdos91.erdos_91",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that sufficiently large optimal point sets for distinct distances can have different shapes."
+}

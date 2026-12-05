@@ -1,0 +1,23 @@
+{
+  "id": "0140",
+  "title": "Prime values of a square plus the prime count",
+  "description": "Let $\\pi(n)$ count the primes at most $n$. Show that $n^2+\\pi(n)$ is prime for infinitely many natural numbers $n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A228828",
+    "url": "https://oeis.org/A228828",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/228828.lean",
+    "declaration": "OeisA228828.conjecture",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many squares that become prime when the corresponding prime count is added."
+}

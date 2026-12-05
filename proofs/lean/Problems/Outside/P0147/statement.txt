@@ -1,0 +1,1 @@
+Set.Infinite (setOf (fun n : ℕ => Nat.totient n = Nat.totient (n + 1)))

@@ -1,0 +1,23 @@
+{
+  "id": "0102",
+  "title": "Legendre's conjecture",
+  "description": "For every positive integer $n$, prove that the open interval between $n^2$ and $(n+1)^2$ contains a prime. The prime must lie strictly between the two squares.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Legendre%27s_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0b6738965b16912ab122e797599a77a14de630f2",
+    "path": "FormalConjectures/Wikipedia/LegendreConjecture.lean",
+    "declaration": "LegendreConjecture.legendre_conjecture",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Extracted the proposition without the theorem wrapper or placeholder proof."
+  },
+  "summary": "Find a prime strictly between each pair of consecutive positive squares."
+}

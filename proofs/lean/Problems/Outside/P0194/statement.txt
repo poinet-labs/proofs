@@ -1,0 +1,2 @@
+∀ n : ℕ, 0 < n → ∀ A : Finset (Finset (Fin n)), A ≠ {∅} →
+  (∀ X ∈ A, ∀ Y ∈ A, X ∪ Y ∈ A) → ∃ i : Fin n, A.card ≤ 2 * (A.filter (fun x => i ∈ x)).card

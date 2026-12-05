@@ -1,0 +1,23 @@
+{
+  "id": "0144",
+  "title": "Primorial denominators in a Möbius sum",
+  "description": "Sum $k^{\\mu(k)}$ for $1\\leq k\\leq n$, where the Möbius function takes the values $-1,0,1$. Reduce the sum to lowest terms.\n\nProve that its denominator equals the product of all primes at most $n$ for infinitely many $n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A080326",
+    "url": "https://oeis.org/A080326",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/80326.lean",
+    "declaration": "OeisA80326.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many Möbius sums whose reduced denominators are primorials."
+}

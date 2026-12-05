@@ -1,0 +1,6 @@
+∀ n : ℕ, ∀ T : (k : ℕ) → SimpleGraph (Fin k),
+  (∀ k ∈ Set.Icc 2 n, (T k).IsTree) →
+  ∃ f : (k : Set.Icc 2 n) → Fin k.val → Fin n,
+    (∀ k, Function.Injective (f k)) ∧
+    ∀ k l : Set.Icc 2 n, k.val < l.val →
+      Disjoint ((T k.val).map (f k)).edgeSet ((T l.val).map (f l)).edgeSet

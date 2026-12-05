@@ -1,0 +1,4 @@
+∀ α : ℝ, 0 < α → ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ, ∀ {G} [Group G] [Fintype G] [DecidableEq G],
+  ∀ A : Finset (Prod G G), N ≤ Fintype.card G → α * (Fintype.card G : ℝ) ^ 2 ≤ A.card →
+    c * (Fintype.card G : ℝ) ^ 3 ≤ ((Finset.univ.filter (fun t : Prod G (Prod G G) =>
+      t.2.2 ≠ 1 ∧ (t.1, t.2.1) ∈ A ∧ (t.2.2 * t.1, t.2.1) ∈ A ∧ (t.1, t.2.2 * t.2.1) ∈ A)).card : ℝ)

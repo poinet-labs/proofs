@@ -1,0 +1,2 @@
+∀ n : ℕ, 1 < n → (fun a : ℕ => (n.Prime ∧ n ≠ 2) ↔ Nat.ModEq (a * (a - 1)) (n ^ 2) 1)
+  ((Finset.range n).image (fun k => k ^ 2 % n)).card

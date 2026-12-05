@@ -1,0 +1,1 @@
+∃ m : ℕ, m.Coprime 6 ∧ ∀ k l : ℕ, ¬ Nat.Prime (2 ^ k * 3 ^ l * m + 1)

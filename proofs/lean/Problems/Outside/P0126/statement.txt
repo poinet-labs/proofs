@@ -1,0 +1,3 @@
+∀ a : ℕ → ℤ, a 0 = 0 → a 1 = 1 →
+  (∀ n : ℕ, a (n + 2) = Int.xor (a (n + 1)) ((n : ℤ) + 2) - a n) →
+  Set.ncard (setOf (fun n : ℕ => a n = 0)) = 8

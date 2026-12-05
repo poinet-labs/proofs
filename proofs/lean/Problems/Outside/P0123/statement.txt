@@ -1,0 +1,1 @@
+∀ n : ℕ, 0 < n → (n.properDivisors.sum (fun d => d * d.divisors.card) = n ↔ n = 21)

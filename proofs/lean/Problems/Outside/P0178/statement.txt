@@ -1,0 +1,2 @@
+∃ K : NNReal, ∃ f : ℕ → ℤ, LipschitzWith K f ∧
+  ∀ n d : ℕ, 0 < d → f n + f (n + 2 * d) ≠ 2 * f (n + d)

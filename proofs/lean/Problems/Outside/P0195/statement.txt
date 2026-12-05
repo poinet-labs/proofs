@@ -1,0 +1,4 @@
+∀ {k} [Field k] [CharZero k], ∀ F : Fin 2 → MvPolynomial (Fin 2) k,
+  IsUnit (Matrix.det (Matrix.of (fun i j => MvPolynomial.pderiv i (F j)))) →
+  ∃ G : Fin 2 → MvPolynomial (Fin 2) k, ∀ i,
+    MvPolynomial.bind₁ G (F i) = MvPolynomial.X i ∧ MvPolynomial.bind₁ F (G i) = MvPolynomial.X i

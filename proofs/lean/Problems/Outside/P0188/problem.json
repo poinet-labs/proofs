@@ -1,0 +1,23 @@
+{
+  "id": "0188",
+  "title": "Irreducibility of random binary polynomials",
+  "description": "Take a monic polynomial of degree $n$ with constant term one. Independently choose each intermediate coefficient to be zero or one with equal probability.\n\nProve that the probability of irreducibility over the integers tends to one as $n$ tends to infinity.",
+  "category": "algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #93",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.93",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/93.lean",
+    "declaration": "Green93.green_93",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that almost all monic binary-coefficient polynomials with constant term one are irreducible."
+}

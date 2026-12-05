@@ -1,0 +1,1 @@
+∀ m k : ℕ, 1 < m → Nat.digits 10 m = (Nat.digits 10 m).reverse → 5 ≤ k → ¬ ∃ x : ℕ, m = x ^ k

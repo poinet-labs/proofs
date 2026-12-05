@@ -1,0 +1,23 @@
+{
+  "id": "0162",
+  "title": "Integer distances in planar general position",
+  "description": "For each integer $n\\geq4$, construct $n$ points in the Euclidean plane with every pair at integer distance. The points must also be in general position: no three may be collinear and no four may lie on one circle.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #213",
+    "url": "https://www.erdosproblems.com/213",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/213.lean",
+    "declaration": "Erdos213.erdos_213",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Construct arbitrarily large planar point sets in general position with integer pairwise distances."
+}

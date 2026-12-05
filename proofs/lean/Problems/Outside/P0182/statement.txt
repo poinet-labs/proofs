@@ -1,0 +1,3 @@
+∃ c : ℝ, 0 < c ∧ c < 1 ∧ ∃ M : ℕ, ∀ N : ℕ, M ≤ N → ∀ A : Finset ℤ,
+  A ⊆ Finset.Icc 1 (N : ℤ) → (N : ℝ) ^ (1 - c) ≤ (A.card : ℝ) →
+  ∃ x ∈ A, ∃ y ∈ A, ∃ n : ℕ, n ≠ 0 ∧ x - y = (n : ℤ) ^ 2

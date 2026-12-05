@@ -1,0 +1,23 @@
+{
+  "id": "0179",
+  "title": "Counting corners in products of finite groups",
+  "description": "Let $A$ occupy at least a fraction $\\alpha>0$ of $G\\times G$, where $G$ is a sufficiently large finite group.\n\nShow that at least $c_\\alpha\\lvert G\\rvert^3$ triples $(x,y,g)$ with $g$ different from the identity have $(x,y)$, $(gx,y)$, and $(x,gy)$ all in $A$, for some $c_\\alpha>0$.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #18",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.18",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/18.lean",
+    "declaration": "Green18.green_18",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Count nontrivial corners in a dense subset of the Cartesian square of a finite group."
+}

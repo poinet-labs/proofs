@@ -1,0 +1,3 @@
+∀ γ : Circle → (EuclideanSpace ℝ (Fin 2)), Topology.IsEmbedding γ → ∃ a b c d : Circle,
+  γ a + γ c = γ b + γ d ∧ dist (γ a) (γ c) = dist (γ b) (γ d) ∧
+    γ a ≠ γ b ∧ γ b ≠ γ c ∧ dist (γ a) (γ b) / dist (γ b) (γ c) = 1

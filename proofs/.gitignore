@@ -1,0 +1,4 @@
+.DS_Store
+/lean/.lake/
+/node_modules/
+/dist/

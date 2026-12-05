@@ -1,0 +1,23 @@
+{
+  "id": "0135",
+  "title": "Irreducibility of central-binomial polynomials",
+  "description": "For $n\\geq1$, form the polynomial with coefficient $\\binom{2k}{k}^2$ at $X^k$ for $0\\leq k\\leq n$. Form a second polynomial by dividing each coefficient by $k+1$.\n\nProve that both polynomials are irreducible over the rationals for every $n$.",
+  "category": "algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A115257",
+    "url": "https://oeis.org/A115257",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/115257.lean",
+    "declaration": "OeisA115257.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Prove irreducibility for two families of polynomials built from squared central binomial coefficients."
+}

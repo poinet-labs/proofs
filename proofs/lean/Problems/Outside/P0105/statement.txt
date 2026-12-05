@@ -1,0 +1,1 @@
+∃ q : ℕ, 1000000 ≤ q ∧ IsPrimePow q ∧ IsPrimePow (q + 2) ∧ ¬ Nat.Prime q ∧ ¬ Nat.Prime (q + 2)

@@ -1,0 +1,1 @@
+∀ p : ℕ, p.Prime → p ≠ 2 → orderOf (2 : ZMod (p ^ 3)) = p * orderOf (2 : ZMod (p ^ 2))

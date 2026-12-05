@@ -1,0 +1,23 @@
+{
+  "id": "0109",
+  "title": "Prime-producing splits of an integer",
+  "description": "Given any integer $n>1$, prove that it can be split into two positive integers $x$ and $y$ with $x+y=n$ such that $2^x+y$ is prime. The order of the summands matters in the primality condition.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A231201",
+    "url": "https://oeis.org/A231201",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/231201.lean",
+    "declaration": "OeisA231201.conjecture",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Split each integer greater than one into two parts that yield a prime after exponentiating the first."
+}

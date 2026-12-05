@@ -1,0 +1,23 @@
+{
+  "id": "0183",
+  "title": "Sums of two squares in short intervals",
+  "description": "Show that for every sufficiently large real $X$, there exist nonnegative integers $a,b$ such that $X-X^{1/4}/10\\leq a^2+b^2\\leq X$.\n\nThe same coefficient $1/10$ must work throughout.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #66",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.66",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/66.lean",
+    "declaration": "Green66.green_66",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Locate a sum of two squares just below each sufficiently large real number."
+}

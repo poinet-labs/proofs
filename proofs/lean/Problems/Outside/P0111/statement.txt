@@ -1,0 +1,1 @@
+∀ n : ℕ, (Finset.filter IsPrimePow (Finset.Ioo (Nat.nth Nat.Prime n) (Nat.nth Nat.Prime (n + 1)))).card ≤ 2

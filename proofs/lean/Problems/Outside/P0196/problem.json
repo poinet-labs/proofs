@@ -1,0 +1,23 @@
+{
+  "id": "0196",
+  "title": "Transcendence of the sum of e and pi",
+  "description": "Let $e$ be the base of the natural logarithm and let $\\pi$ be the circle constant.\n\nShow that $e+\\pi$ is transcendental over the rationals: no nonzero polynomial with rational coefficients vanishes at this sum.",
+  "category": "algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Transcendental_number",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/Transcendental.lean",
+    "declaration": "Transcendental.exp_add_pi_transcendental",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that the sum of two familiar transcendental constants is itself transcendental."
+}

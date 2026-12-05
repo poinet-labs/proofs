@@ -1,0 +1,6 @@
+∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+  (fun count : Finset (EuclideanSpace ℝ (Fin 2)) → ℕ =>
+    ∃ A B : Finset (EuclideanSpace ℝ (Fin 2)), A.card = n ∧ B.card = n ∧
+      (∀ C : Finset (EuclideanSpace ℝ (Fin 2)), C.card = n → count A ≤ count C ∧ count B ≤ count C) ∧
+      ¬ ∃ f : DilationEquiv (EuclideanSpace ℝ (Fin 2)) (EuclideanSpace ℝ (Fin 2)), Set.image (fun x => f x) (A : Set (EuclideanSpace ℝ (Fin 2))) = (B : Set (EuclideanSpace ℝ (Fin 2))))
+  (fun S => Set.ncard (setOf (fun r : ℝ => ∃ x ∈ S, ∃ y ∈ S, x ≠ y ∧ dist x y = r)))

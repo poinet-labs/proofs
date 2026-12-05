@@ -1,0 +1,1 @@
+Transcendental ℚ (Real.exp 1 + Real.pi)

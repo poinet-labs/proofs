@@ -1,0 +1,23 @@
+{
+  "id": "0105",
+  "title": "Composite prime powers two apart",
+  "description": "The numbers $25=5^2$ and $27=3^3$ are composite prime powers differing by two. Find such a pair $q,q+2$ with $q\\geq 10^6$. Both numbers must be powers of primes with exponents at least two.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A113609",
+    "url": "https://oeis.org/A113609",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/113609.lean",
+    "declaration": "OeisA113609.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find two composite prime powers two units apart beyond the first million integers."
+}

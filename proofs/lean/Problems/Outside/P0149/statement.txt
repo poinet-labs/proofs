@@ -1,0 +1,3 @@
+0 < Filter.limsup (fun b : ℕ =>
+  (Set.ncard (setOf (fun n : ℕ => n < b ∧ Odd n ∧
+    ¬ ∃ p k l : ℕ, p.Prime ∧ n = p + 2 ^ k + 2 ^ l)) : ℝ) / b) Filter.atTop

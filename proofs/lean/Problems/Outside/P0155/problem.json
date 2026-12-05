@@ -1,0 +1,23 @@
+{
+  "id": "0155",
+  "title": "Totient divisibility with an arbitrary shift",
+  "description": "Fix an integer $a$, which may be positive, negative, or zero.\n\nShow that there are infinitely many natural numbers $n$ for which Euler's totient $\\varphi(n)$ divides $n+a$ in the integers.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #828",
+    "url": "https://www.erdosproblems.com/828",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/828.lean",
+    "declaration": "Erdos828.erdos_828",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find infinitely many divisibility relations for Euler's totient after any fixed additive shift."
+}

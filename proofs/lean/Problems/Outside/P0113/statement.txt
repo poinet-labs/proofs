@@ -1,0 +1,1 @@
+¬ ∃ k : ℕ, (Nat.digits 10 k.factorial).count 6 = 24

@@ -1,0 +1,2 @@
+∀ p : ℕ, p.Prime → ∃ k : ℕ,
+  Nat.minFac (Nat.iterate (fun x : ℕ => x * Nat.minFac (x + 1)) k 1 + 1) = p

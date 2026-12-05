@@ -1,0 +1,23 @@
+{
+  "id": "0195",
+  "title": "The two-variable Jacobian conjecture",
+  "description": "Let $F$ be a polynomial map in two variables over a field of characteristic zero. Suppose its Jacobian determinant is a nonzero constant.\n\nProve that there is a polynomial map $G$ such that both compositions of $F$ and $G$ are the identity.",
+  "category": "algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jacobian_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/JacobianConjecture.lean",
+    "declaration": "JacobianConjecture.jacobian_conjecture_two_variables",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Recover a two-sided polynomial inverse from a constant nonzero Jacobian determinant in two variables."
+}

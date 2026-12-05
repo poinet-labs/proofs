@@ -1,0 +1,23 @@
+{
+  "id": "0182",
+  "title": "Square differences in large integer sets",
+  "description": "Find a constant $0<c<1$ such that for all sufficiently large $N$, every subset of $\\{1,\\ldots,N\\}$ of size at least $N^{1-c}$ contains two elements whose difference is a nonzero perfect square.",
+  "category": "combinatorics",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #65",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.65",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/65.lean",
+    "declaration": "Green65.green_65",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a nonzero square difference in every sufficiently large subset of an integer interval of the specified size."
+}

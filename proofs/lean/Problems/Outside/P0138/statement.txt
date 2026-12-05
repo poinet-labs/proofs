@@ -1,0 +1,1 @@
+∀ z : ℤ, Set.Infinite (setOf (fun n : ℕ => ((Nat.digits 3 n).sum : ℤ) - ((Nat.digits 2 n).sum : ℤ) = z))

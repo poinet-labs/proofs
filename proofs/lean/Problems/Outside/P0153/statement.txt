@@ -1,0 +1,1 @@
+Irrational (tsum (fun n : ℕ => (Nat.totient n : ℝ) / 2 ^ n))

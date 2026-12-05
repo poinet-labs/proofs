@@ -1,0 +1,23 @@
+{
+  "id": "0185",
+  "title": "A nearly balanced line through two given points",
+  "description": "For every finite planar set of at least two points, find a line through two distinct points of the set such that the numbers of points strictly on either side differ by at most $100$.\n\nPoints lying on the line contribute to neither count.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #75",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.75",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/75.lean",
+    "declaration": "Green75.green_75",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find a line through two members of a planar set that nearly balances the points on its two sides."
+}

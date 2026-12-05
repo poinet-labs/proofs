@@ -1,0 +1,23 @@
+{
+  "id": "0123",
+  "title": "A fixed point of a weighted divisor sum",
+  "description": "For each proper positive divisor $d$ of $n$, multiply $d$ by its number of positive divisors.\n\nShow that the sum of these products is equal to $n$ if and only if $n=21$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A245211",
+    "url": "https://oeis.org/A245211",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/245211.lean",
+    "declaration": "OeisA245211.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Identify the only positive integer reproduced by a weighted sum of its proper divisors."
+}

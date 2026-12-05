@@ -1,0 +1,23 @@
+{
+  "id": "0190",
+  "title": "Conway's 99-graph problem",
+  "description": "Does a simple undirected graph on exactly $99$ vertices exist in which adjacent vertices have exactly one common neighbor and distinct nonadjacent vertices have exactly two common neighbors? Both conditions must hold for every pair of the corresponding kind.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Conway%27s_99-graph_problem",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/Conway99Graph.lean",
+    "declaration": "Conway99Graph.conway99Graph",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Construct a 99-vertex graph satisfying two exact common-neighbor counts."
+}

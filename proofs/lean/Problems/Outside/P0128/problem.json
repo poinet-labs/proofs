@@ -1,0 +1,23 @@
+{
+  "id": "0128",
+  "title": "Every prime in the Euclid–Mullin sequence",
+  "description": "Start with the empty product $P=1$. At each step append the least prime factor of $P+1$ to the sequence and multiply $P$ by that factor.\n\nProve that every prime eventually appears.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A000945",
+    "url": "https://oeis.org/A000945",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/945.lean",
+    "declaration": "OeisA945.every_prime_occurs",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether the least-prime-factor rule in the Euclid–Mullin construction eventually selects every prime."
+}

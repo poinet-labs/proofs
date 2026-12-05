@@ -1,0 +1,23 @@
+{
+  "id": "0158",
+  "title": "Falling factorial divisors of central binomial coefficients",
+  "description": "Fix a natural number $k$.\n\nShow that some natural number $n$ satisfies $n(n-1)\\cdots(n-k)\\mid\\binom{2n}{n}$, with the product read as the falling factorial of length $k+1$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #396",
+    "url": "https://www.erdosproblems.com/396",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/396.lean",
+    "declaration": "Erdos396.erdos_396",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Make a product of consecutive descending integers divide a central binomial coefficient."
+}

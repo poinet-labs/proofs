@@ -1,0 +1,11 @@
+{
+  "id": "0002",
+  "title": "Adding zero on the left",
+  "description": "Let $n$ be any natural number, including zero. Prove that placing zero on the left of the sum leaves the value unchanged: $0+n=n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "summary": "Prove that zero is a left identity for addition on the natural numbers."
+}

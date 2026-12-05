@@ -1,0 +1,23 @@
+{
+  "id": "0153",
+  "title": "Irrationality of a weighted totient series",
+  "description": "Let $\\varphi(n)$ denote Euler’s totient, the number of positive integers at most $n$ that are coprime to $n$ for $n\\geq1$. Consider the weighted series\n\n$$\\sum_{n=0}^{\\infty}\\frac{\\varphi(n)}{2^n}.$$\n\nShow that its sum is irrational.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #249",
+    "url": "https://www.erdosproblems.com/249",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/249.lean",
+    "declaration": "Erdos249.erdos_249",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether a convergent series of Euler totients weighted by powers of two is irrational."
+}

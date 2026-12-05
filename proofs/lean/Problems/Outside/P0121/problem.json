@@ -1,0 +1,23 @@
+{
+  "id": "0121",
+  "title": "A congruence for unitary divisor sums",
+  "description": "A divisor $d$ of $n$ is unitary when $d$ is coprime to $n/d$. Suppose the sum of all positive divisors of $n>0$ equals twice the sum of its unitary divisors.\n\nProve that $n\\equiv108\\pmod{216}$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A063880",
+    "url": "https://oeis.org/A063880",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/63880.lean",
+    "declaration": "OeisA63880.mod_216_of_a",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Locate the solutions of a divisor-sum equation in a single residue class modulo 216."
+}

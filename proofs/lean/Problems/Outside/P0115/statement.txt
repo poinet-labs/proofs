@@ -1,0 +1,1 @@
+∀ n : ℕ, ¬ IsSquare (Int.floor (Real.pi * (10 : ℝ) ^ n)).toNat

@@ -1,0 +1,23 @@
+{
+  "id": "0115",
+  "title": "Square prefixes of pi",
+  "description": "For each natural number $n$, shift the decimal point of $\\pi$ by $n$ places and discard the fractional part.\n\nShow that none of the resulting integers $\\lfloor 10^n\\pi\\rfloor$ is a perfect square.",
+  "category": "integer-sequences",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A011545",
+    "url": "https://oeis.org/A011545",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/11545.lean",
+    "declaration": "OeisA11545.conjecture1",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that truncating the decimal expansion of pi never produces a perfect square."
+}

@@ -1,0 +1,2 @@
+∀ n : ℕ, 0 < n → ∃ k : ℕ, n < k ∧
+  Nat.nth Nat.Prime (n - 1) + Nat.nth Nat.Prime n ∣ Nat.nth Nat.Prime (k - 1) + Nat.nth Nat.Prime k

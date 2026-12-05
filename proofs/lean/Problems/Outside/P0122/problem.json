@@ -1,0 +1,23 @@
+{
+  "id": "0122",
+  "title": "A congruence for maximal quadratic radicands",
+  "description": "Fix a class number $n$. Let $k$ be the largest squarefree natural number for which $X^2+k$ is irreducible over the rationals and its root field has class number $n$, whenever such a maximum exists.\n\nShow that $k\\equiv19\\pmod{24}$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A038552",
+    "url": "https://oeis.org/A038552",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/38552.lean",
+    "declaration": "OeisA38552.mod_24_of_isA038552",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine a congruence for the largest squarefree radicand giving a prescribed quadratic class number."
+}

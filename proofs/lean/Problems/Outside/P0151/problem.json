@@ -1,0 +1,23 @@
+{
+  "id": "0151",
+  "title": "Finiteness of unitary perfect numbers",
+  "description": "A positive divisor $d$ of $n$ is unitary if $d$ and $n/d$ are coprime. A positive integer is unitary perfect if its proper unitary divisors sum to the integer itself.\n\nShow that there are only finitely many such integers.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #1052",
+    "url": "https://www.erdosproblems.com/1052",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/1052.lean",
+    "declaration": "Erdos1052.erdos_1052",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether the list of unitary perfect numbers is finite."
+}

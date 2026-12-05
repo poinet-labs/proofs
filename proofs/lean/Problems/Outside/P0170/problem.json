@@ -1,0 +1,23 @@
+{
+  "id": "0170",
+  "title": "Dense graphs avoiding one even cycle length",
+  "description": "Fix an integer $k\\geq3$.\n\nProve that there is a constant $c_k>0$ such that for every sufficiently large $n$, some graph on $n$ vertices has at least $c_kn^{1+1/k}$ edges and contains no cycle of length $2k$.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #572",
+    "url": "https://www.erdosproblems.com/572",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/572.lean",
+    "declaration": "Erdos572.erdos_572",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Construct dense graphs avoiding a cycle of any one prescribed even length of at least six."
+}

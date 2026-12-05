@@ -1,0 +1,4 @@
+∀ k l : ℕ, ∃ N : ℕ, ∀ P : Finset (Prod ℝ ℝ), N ≤ P.card →
+  (∃ S : Finset (Prod ℝ ℝ), S ⊆ P ∧ S.card = k ∧ Collinear ℝ (S : Set (Prod ℝ ℝ))) ∨
+  (∃ S : Finset (Prod ℝ ℝ), S ⊆ P ∧ S.card = l ∧ (S : Set (Prod ℝ ℝ)).Pairwise
+    (fun u v => ∀ w ∈ P, w ∉ openSegment ℝ u v))

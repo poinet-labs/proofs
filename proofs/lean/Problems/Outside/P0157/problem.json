@@ -1,0 +1,23 @@
+{
+  "id": "0157",
+  "title": "Powers of two with no ternary digit two",
+  "description": "Write each power $2^k$, $k\\geq0$, in base three.\n\nShow that only finitely many of these powers have a representation consisting entirely of zeros and ones.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #406",
+    "url": "https://www.erdosproblems.com/406",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/406.lean",
+    "declaration": "Erdos406.erdos_406",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that only finitely many powers of two avoid the digit two in base three."
+}

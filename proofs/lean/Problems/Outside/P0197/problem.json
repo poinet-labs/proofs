@@ -1,0 +1,23 @@
+{
+  "id": "0197",
+  "title": "Büchi's problem for integer squares",
+  "description": "Show that there is a positive integer $M$ with the following property. For integers $x,a$, if $(x+j)^2+a$ is a perfect square for every $j$ from zero through $M-1$, then $a=0$.\n\nThe same $M$ must work for every pair $x,a$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/B%C3%BCchi%27s_problem",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/Wikipedia/Buchi.lean",
+    "declaration": "Buchi.buchi_problem",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether a sufficiently long run of shifted squares can consist entirely of squares for a nonzero shift."
+}

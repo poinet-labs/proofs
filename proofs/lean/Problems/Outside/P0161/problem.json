@@ -1,0 +1,23 @@
+{
+  "id": "0161",
+  "title": "The convex polygon threshold in the plane",
+  "description": "For $n\\geq3$, let $N(n)$ be the smallest number of planar points, no three collinear, that guarantees a choice of $n$ points all lying at the vertices of their convex hull.\n\nProve that $N(n)=2^{n-2}+1$.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #107",
+    "url": "https://www.erdosproblems.com/107",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/107.lean",
+    "declaration": "Erdos107.erdos_107",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine exactly how many points in general position force a convex polygon of a given size."
+}

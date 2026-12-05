@@ -1,0 +1,2 @@
+∀ A : Finset (Prod ℝ ℝ), ∃ B : Finset (Prod ℝ ℝ), B.card ≤ A.card / 2 ∧ ∀ a b : (Prod ℝ ℝ),
+  1000 ≤ (A.filter (fun p => p ∈ Set.Icc a b)).card → ∃ p ∈ B, p ∈ Set.Icc a b

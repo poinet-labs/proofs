@@ -1,0 +1,23 @@
+{
+  "id": "0112",
+  "title": "Can a divisor sum leave remainder five?",
+  "description": "Let $\\sigma(x)$ be the sum of the positive divisors of $x$, including $x$ itself.\n\nShow that no positive integer $x$ leaves remainder five when $\\sigma(x)$ is divided by $x$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A076495",
+    "url": "https://oeis.org/A076495",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/76495.lean",
+    "declaration": "OeisA76495.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Rule out a remainder of five when a positive integer divides the sum of its divisors."
+}

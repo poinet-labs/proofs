@@ -1,0 +1,23 @@
+{
+  "id": "0159",
+  "title": "Arithmetic progressions of consecutive primes",
+  "description": "For each integer $k\\geq3$, find a block of $k$ consecutive entries in the increasing sequence of primes whose successive differences are all equal. No other primes may lie between consecutive entries of the block.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #141",
+    "url": "https://www.erdosproblems.com/141",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/141.lean",
+    "declaration": "Erdos141.erdos_141",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Find equally spaced runs of consecutive primes of every prescribed length."
+}

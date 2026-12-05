@@ -1,0 +1,23 @@
+{
+  "id": "0134",
+  "title": "Odd harmonic divisor numbers",
+  "description": "A positive integer is a harmonic divisor number if the harmonic mean of its positive divisors is an integer.\n\nShow that the only odd integer with this property is one.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A001599",
+    "url": "https://oeis.org/A001599",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/1599.lean",
+    "declaration": "OeisA1599.eq_one_of_odd_of_a",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that an odd integer with integral harmonic mean of divisors must equal one."
+}

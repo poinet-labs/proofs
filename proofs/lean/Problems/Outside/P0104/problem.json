@@ -1,0 +1,23 @@
+{
+  "id": "0104",
+  "title": "The Hadamard matrix conjecture",
+  "description": "Let $n$ be a natural number divisible by four. Seek an $n$-by-$n$ real matrix $H$ with every entry equal to $1$ or $-1$.\n\nShow that $H$ can attain the Hadamard determinant bound exactly:\n\n$$\\lvert\\det H\\rvert=n^{n/2}.$$",
+  "category": "linear-algebra",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "wikipedia",
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hadamard_matrix#Hadamard_conjecture",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0b6738965b16912ab122e797599a77a14de630f2",
+    "path": "FormalConjectures/Wikipedia/Hadamard.lean",
+    "declaration": "Hadamard.HadamardConjecture",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Expanded IsHadamard, expressed membership in the two-element set as a disjunction, and quantified over orders divisible by four."
+  },
+  "summary": "Construct a matrix of signs attaining the largest possible absolute determinant at every order divisible by four."
+}

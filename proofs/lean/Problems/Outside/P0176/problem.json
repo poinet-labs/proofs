@@ -1,0 +1,23 @@
+{
+  "id": "0176",
+  "title": "Factoring a factorial into smaller factorials",
+  "description": "Consider representations $n!=a_1!\\cdots a_k!$ where $n-1>a_1\\geq\\cdots\\geq a_k\\geq2$.\n\nShow that only finitely many such representations exist. Ordering the factors prevents rearrangements from counting as new solutions.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #373",
+    "url": "https://www.erdosproblems.com/373",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/373.lean",
+    "declaration": "Erdos373.erdos_373",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that only finitely many factorials admit the specified factorization into smaller factorials."
+}

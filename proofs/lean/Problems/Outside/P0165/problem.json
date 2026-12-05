@@ -1,0 +1,23 @@
+{
+  "id": "0165",
+  "title": "Decomposing a connected graph into paths",
+  "description": "Let $G$ be a connected graph on $n$ vertices.\n\nProve that its edges can be partitioned into at most $\\lceil n/2\\rceil$ simple paths. The paths may share vertices, but each edge must belong to exactly one path.",
+  "category": "graph-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #583",
+    "url": "https://www.erdosproblems.com/583",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/583.lean",
+    "declaration": "Erdos583.erdos_583",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Cover every edge of a connected graph exactly once using at most half its vertex count rounded up in paths."
+}

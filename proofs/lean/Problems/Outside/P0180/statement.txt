@@ -1,0 +1,4 @@
+∃ N : ℕ, ∀ p : ℕ, N ≤ p → p.Prime →
+  100 < Real.sqrt p ∧ Real.sqrt p < p ∧ ∀ A : Finset (ZMod p), A.card = Nat.floor (Real.sqrt p) →
+  ∃ c : Units (ZMod p), ∃ x : ZMod p, ∀ i : ℕ, i < Nat.floor (100 * (p : ℝ) / Real.sqrt p) →
+    ∀ a ∈ A, x + (i : ZMod p) ≠ (c : ZMod p) * a

@@ -1,0 +1,1 @@
+∀ a : ℤ, Set.Infinite (setOf (fun n : ℕ => (Nat.totient n : ℤ) ∣ (n : ℤ) + a))

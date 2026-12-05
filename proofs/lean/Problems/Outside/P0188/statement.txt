@@ -1,0 +1,7 @@
+Filter.Tendsto (fun n : ℕ =>
+  (fun p : (Fin n → Fin 2) → Polynomial ℤ =>
+    (Set.ncard (setOf (fun a => (p a).coeff 0 ≠ 0 ∧ Irreducible (p a))) : ℝ) /
+    Set.ncard (setOf (fun a => (p a).coeff 0 ≠ 0)))
+  (fun a => Polynomial.X ^ n + Finset.univ.sum
+    (fun j : Fin n => Polynomial.C ((a j).val : ℤ) * Polynomial.X ^ j.val)))
+  Filter.atTop (nhds 1)

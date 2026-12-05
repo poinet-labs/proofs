@@ -1,0 +1,77 @@
+name: Validate market statement
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        required: true
+        type: string
+      head_sha:
+        required: true
+        type: string
+      problem_id:
+        required: true
+        type: string
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: statement-${{ inputs.problem_id }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read candidate statement at its fixed commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr }}
+          HEAD_SHA: ${{ inputs.head_sha }}
+          PROBLEM: ${{ inputs.problem_id }}
+        run: |
+          [[ "$PR" =~ ^[1-9][0-9]*$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ && "$PROBLEM" =~ ^[0-9]{4,}$ ]]
+          test "$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" --jq .head.sha)" = "$HEAD_SHA"
+          sudo install -d -o "$USER" /opt/unsorry /opt/unsorry/result
+          git clone --local . /opt/unsorry/repo
+          gh api "repos/$GITHUB_REPOSITORY/contents/proofs/lean/Problems/Outside/P$PROBLEM/statement.txt?ref=$HEAD_SHA" --jq .content | base64 -d > /opt/unsorry/result/statement.txt
+          digest=$(sha256sum /opt/unsorry/result/statement.txt | cut -d' ' -f1)
+          jq -n --arg id "$PROBLEM" --arg head "$HEAD_SHA" --arg base "$GITHUB_SHA" --argjson pr "$PR" --arg digest "$digest" \
+            '{problem_id:$id,pr:$pr,head_sha:$head,base_sha:$base,statement_sha256:$digest,verdict:"fault"}' > /opt/unsorry/result/result.json
+      - name: Free runner disk space for Lean cache
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /usr/share/swift
+      - name: Restore prebuilt Lean environment cache
+        id: lean-cache
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            /opt/unsorry/elan
+            /opt/unsorry/repo/proofs/lean/.lake
+          key: unsorry-lean-v2-${{ hashFiles('proofs/lean/lean-toolchain', 'proofs/lean/lake-manifest.json', 'proofs/lean/lakefile.toml', 'proofs/lean/CheckLemma.lean', 'proofs/lean/Problems.lean', 'proofs/lean/Problems/Defs.lean') }}
+      - name: Prebuild trusted Lean environment
+        if: steps.lean-cache.outputs.cache-hit != 'true'
+        working-directory: /opt/unsorry/repo/proofs
+        run: bash .github/scripts/verify-isolated.sh /opt/unsorry/result prebuild
+      - name: Save prebuilt Lean environment cache
+        if: steps.lean-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            /opt/unsorry/elan
+            /opt/unsorry/repo/proofs/lean/.lake
+          key: ${{ steps.lean-cache.outputs.cache-primary-key }}
+      - name: Check the proposition in the trusted Lean environment
+        working-directory: /opt/unsorry/repo/proofs
+        run: bash .github/scripts/verify-isolated.sh /opt/unsorry/result statement
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: statement-result
+          retention-days: 7
+          path: /opt/unsorry/result/result.json
+          if-no-files-found: ignore

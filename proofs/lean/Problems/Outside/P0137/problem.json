@@ -1,0 +1,23 @@
+{
+  "id": "0137",
+  "title": "The order of two modulo prime cubes",
+  "description": "For odd $q$, the multiplicative order of two modulo $q$ is the least positive $k$ for which $2^k\\equiv1\\pmod q$.\n\nProve that for every odd prime $p$, the order modulo $p^3$ is $p$ times the order modulo $p^2$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A002326",
+    "url": "https://oeis.org/A002326",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/2326.lean",
+    "declaration": "OeisA2326.conjecture1",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Relate the orders of two modulo the square and the cube of the same odd prime."
+}

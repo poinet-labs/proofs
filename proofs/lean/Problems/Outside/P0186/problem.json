@@ -1,0 +1,23 @@
+{
+  "id": "0186",
+  "title": "Hitting heavy axis-parallel rectangles",
+  "description": "Given $n$ points in the plane, choose at most $\\lfloor n/2\\rfloor$ points so that every closed axis-parallel rectangle containing at least $1000$ of the original points contains a chosen point.\n\nThe chosen points may lie anywhere in the plane.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #76",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.76",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/76.lean",
+    "declaration": "Green76.green_76",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Hit every rectangle containing a thousand original points using at most half as many points as the original set."
+}

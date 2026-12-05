@@ -1,0 +1,1 @@
+∀ n : ℕ, ∃ i : ℕ, 0 < i ∧ (fun r : ℚ => (r.num - (r.den : ℤ)).toNat = n) (mkRat (i.divisors.sum id : ℤ) i)

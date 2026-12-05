@@ -1,0 +1,23 @@
+{
+  "id": "0139",
+  "title": "Numerator gaps in reduced divisor-sum ratios",
+  "description": "Write $\\sigma(i)/i$ in lowest terms as $u/v$, where $\\sigma(i)$ is the sum of the positive divisors of $i$.\n\nShow that for every natural number $n$ there is a positive integer $i$ for which $u-v=n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A243512",
+    "url": "https://oeis.org/A243512",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/243512.lean",
+    "declaration": "OeisA243512.conjecture",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Realize every nonnegative integer as the numerator minus the denominator of a reduced divisor-sum ratio."
+}

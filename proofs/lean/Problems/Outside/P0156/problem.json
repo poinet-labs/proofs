@@ -1,0 +1,23 @@
+{
+  "id": "0156",
+  "title": "Irrationality of a reciprocal factorial series",
+  "description": "For each integer $n\\geq2$, take the reciprocal of the integer one below $n!$. Prove that the sum $\\sum_{n=2}^{\\infty}1/(n!-1)$ is irrational.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #68",
+    "url": "https://www.erdosproblems.com/68",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/68.lean",
+    "declaration": "Erdos68.erdos_68",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Determine whether summing the reciprocals of factorials minus one gives an irrational number."
+}

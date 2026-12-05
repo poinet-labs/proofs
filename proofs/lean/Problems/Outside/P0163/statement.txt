@@ -1,0 +1,7 @@
+∀ k : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n →
+  (fun separated : Set (Finset (EuclideanSpace ℝ (Fin 2))) => ∃ S : Finset (Finset (EuclideanSpace ℝ (Fin 2))), k ≤ S.card ∧
+    (∀ A ∈ S, A ∈ separated ∧ ∀ B : Finset (EuclideanSpace ℝ (Fin 2)), B ∈ separated →
+      Metric.diam (A : Set (EuclideanSpace ℝ (Fin 2))) ≤ Metric.diam (B : Set (EuclideanSpace ℝ (Fin 2)))) ∧
+    (∀ A ∈ S, ∀ B ∈ S, A ≠ B →
+      ¬ ∃ f : IsometryEquiv (EuclideanSpace ℝ (Fin 2)) (EuclideanSpace ℝ (Fin 2)), Set.image (fun x => f x) (A : Set (EuclideanSpace ℝ (Fin 2))) = (B : Set (EuclideanSpace ℝ (Fin 2)))))
+  (setOf (fun A : Finset (EuclideanSpace ℝ (Fin 2)) => A.card = n ∧ (A : Set (EuclideanSpace ℝ (Fin 2))).Pairwise (fun x y => 1 ≤ dist x y)))

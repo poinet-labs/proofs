@@ -1,0 +1,23 @@
+{
+  "id": "0184",
+  "title": "The big-line–big-clique conjecture",
+  "description": "Two points of a planar set are visible to one another if their open line segment contains no other point of the set.\n\nProve that for any fixed $k$ and $\\ell$, every sufficiently large finite planar set contains either $k$ collinear points or $\\ell$ pairwise visible points.",
+  "category": "discrete-geometry",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "green",
+    "label": "Ben Green #70",
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.70",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/GreensOpenProblems/70.lean",
+    "declaration": "Green70.green_70",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Force either a long line of points or a large set of pairwise visible points in the plane."
+}

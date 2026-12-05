@@ -1,0 +1,23 @@
+{
+  "id": "0136",
+  "title": "Representation by a square and three weighted cubes",
+  "description": "Fix a weight $m\\in\\{3,4,5,6\\}$. Given any natural number $n$, find nonnegative integers $w,x,y,z$ satisfying\n\n$$n=w^2+x^3+2y^3+mz^3.$$\n\nThe claim must hold for each of the four weights, with the choice of $w,x,y,z$ allowed to depend on both $m$ and $n$.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "oeis",
+    "label": "OEIS A262824",
+    "url": "https://oeis.org/A262824",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/OEIS/262824.lean",
+    "declaration": "OeisA262824.conjecture_1",
+    "copyright": "Copyright 2026 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Represent every natural number using one square and three cubes with prescribed weights."
+}

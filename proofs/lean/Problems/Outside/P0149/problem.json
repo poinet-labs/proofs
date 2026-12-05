@@ -1,0 +1,23 @@
+{
+  "id": "0149",
+  "title": "Odd numbers outside a prime-and-powers sumset",
+  "description": "Consider the odd natural numbers that cannot be written as $p+2^k+2^\\ell$, where $p$ is prime and $k,\\ell$ are nonnegative integers.\n\nProve that their upper density is positive: the proportion of such numbers among all integers below $N$ has positive limit superior.",
+  "category": "number-theory",
+  "type": "lean",
+  "imports": [
+    "Mathlib"
+  ],
+  "source": {
+    "collection": "erdos",
+    "label": "Erdős #9",
+    "url": "https://www.erdosproblems.com/9",
+    "repository": "https://github.com/google-deepmind/formal-conjectures",
+    "revision": "0cad5b952cd6db11cf9d9b0e014a4d692553e882",
+    "path": "FormalConjectures/ErdosProblems/9.lean",
+    "declaration": "Erdos9.erdos_9",
+    "copyright": "Copyright 2025 The Formal Conjectures Authors.",
+    "license": "Apache-2.0",
+    "adaptation": "Restated using Mathlib in the Unsorry statement format."
+  },
+  "summary": "Show that odd numbers outside a specified additive representation form a set of positive upper density."
+}

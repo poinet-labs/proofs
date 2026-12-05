@@ -1,0 +1,4 @@
+∀ n : ℕ, 4 ≤ n → ∃ S : Set (EuclideanSpace ℝ (Fin 2)), S.Finite ∧ S.ncard = n ∧
+  (∀ x ∈ S, ∀ y ∈ S, ∀ z ∈ S, x ≠ y → x ≠ z → y ≠ z → ¬ Collinear ℝ {x, y, z}) ∧
+  (∀ Q : Set (EuclideanSpace ℝ (Fin 2)), Q ⊆ S ∧ Q.ncard = 4 → ¬ EuclideanGeometry.Cospherical Q) ∧
+  S.Pairwise (fun x y => ∃ z : ℤ, dist x y = (z : ℝ))

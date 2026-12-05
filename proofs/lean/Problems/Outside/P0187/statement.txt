@@ -1,0 +1,5 @@
+∃ o : ℕ → ℝ, Filter.Tendsto o Filter.atTop (nhds 0) ∧
+  ∃ C : ℝ, 0 < C ∧ ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ S : Finset (EuclideanSpace ℝ (Fin 2)), S.card = n →
+    (S : Set (EuclideanSpace ℝ (Fin 2))) ⊆ Metric.closedBall 0 1 → ¬ Collinear ℝ (S : Set (EuclideanSpace ℝ (Fin 2))) →
+    ∃ a ∈ S, ∃ b ∈ S, ∃ c ∈ S, a ≠ b ∧ a ≠ c ∧ b ≠ c ∧
+      abs ((b 0 - a 0) * (c 1 - a 1) - (b 1 - a 1) * (c 0 - a 0)) / 2 ≤ C * (n : ℝ) ^ (-2 + o n)
